@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | General Services – Interior Remodeling Miami, FL</title>
+  <meta name="description" content="View past interior remodeling projects by General Services in Miami, FL. Drywall repair, interior painting, cabinet installation, and bathroom vanity transformations." />
+  <meta name="keywords" content="interior remodeling gallery Miami, drywall repair photos, cabinet installation Miami, bathroom vanity before after, interior painting Miami" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">General <span>Services</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="nav-cta">Get a Free Quote</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Past Work</h1>
+      <p>Browse completed projects across Miami. Every photo is a job we're proud to stand behind.</p>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY SECTION ============ -->
+  <section class="section">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-label">Project Gallery</span>
+        <h2>Real Work. Real Results.</h2>
+        <p>
+          From drywall repair to full bathroom vanity installs — see what professional interior remodeling
+          looks like when it's done right.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="gallery-filter">
+        <button class="filter-btn active" onclick="filterGallery('all', this)">All Projects</button>
+        <button class="filter-btn" onclick="filterGallery('drywall', this)">Drywall</button>
+        <button class="filter-btn" onclick="filterGallery('painting', this)">Painting</button>
+        <button class="filter-btn" onclick="filterGallery('cabinets', this)">Cabinets</button>
+        <button class="filter-btn" onclick="filterGallery('vanity', this)">Vanities</button>
+        <button class="filter-btn" onclick="filterGallery('remodel', this)">Remodels</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-full-grid" id="galleryGrid">
+
+        <div class="gallery-item" data-category="drywall">
+          <span class="gallery-item-icon">🧱</span>
+          <span class="gallery-label">Drywall Patch &amp; Finish</span>
+        </div>
+
+        <div class="gallery-item" data-category="painting">
+          <span class="gallery-item-icon">🎨</span>
+          <span class="gallery-label">Living Room Repaint</span>
+        </div>
+
+        <div class="gallery-item" data-category="cabinets">
+          <span class="gallery-item-icon">🪚</span>
+          <span class="gallery-label">Kitchen Cabinet Install</span>
+        </div>
+
+        <div class="gallery-item" data-category="vanity">
+          <span class="gallery-item-icon">🚿</span>
+          <span class="gallery-label">Bathroom Vanity Upgrade</span>
+        </div>
+
+        <div class="gallery-item" data-category="drywall">
+          <span class="gallery-item-icon">🧱</span>
+          <span class="gallery-label">Water Damage Drywall Repair</span>
+        </div>
+
+        <div class="gallery-item" data-category="painting">
+          <span class="gallery-item-icon">🎨</span>
+          <span class="gallery-label">Bedroom &amp; Trim Painting</span>
+        </div>
+
+        <div class="gallery-item" data-category="remodel">
+          <span class="gallery-item-icon">🏠</span>
+          <span class="gallery-label">Full Bathroom Refresh</span>
+        </div>
+
+        <div class="gallery-item" data-category="cabinets">
+          <span class="gallery-item-icon">🪚</span>
+          <span class="gallery-label">Bathroom Cabinet Install</span>
+        </div>
+
+        <div class="gallery-item" data-category="drywall">
+          <span class="gallery-item-icon">🧱</span>
+          <span class="gallery-label">New Room Drywall Install</span>
+        </div>
+
+        <div class="gallery-item" data-category="vanity">
+          <span class="gallery-item-icon">🚿</span>
+          <span class="gallery-label">Double Vanity Install</span>
+        </div>
+
+        <div class="gallery-item" data-category="remodel">
+          <span class="gallery-item-icon">🏠</span>
+          <span class="gallery-label">Kitchen Update — Cabinets + Paint</span>
+        </div>
+
+        <div class="gallery-item" data-category="painting">
+          <span class="gallery-item-icon">🎨</span>
+          <span class="gallery-label">Full Interior Repaint — Rental Unit</span>
+        </div>
+
+      </div>
+
+      <!-- Upload notice -->
+      <div style="margin-top: 48px; background: var(--light-bg); border-radius: 10px; padding: 32px; text-align: center;">
+        <p style="font-size: 1.05rem; color: var(--text-muted);">
+          <strong style="color: var(--primary);">More photos coming soon.</strong><br>
+          We're adding project photos regularly. Want to see work similar to your project?
+        </p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top: 20px;">Contact Us for Project Examples</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ TYPES OF WORK ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What You'll See</span>
+        <h2>Types of Projects in Our Gallery</h2>
+        <p>Every project we photograph shows the same standard: clean, detailed, professional work.</p>
+      </div>
+      <div class="why-grid">
+
+        <div class="why-card">
+          <div class="why-icon">🧱</div>
+          <div>
+            <h3>Drywall Work</h3>
+            <p>Seamless patches, new installations, texture matching, and water damage restoration on walls and ceilings.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🎨</div>
+          <div>
+            <h3>Interior Painting</h3>
+            <p>Sharp-edged, professional paint jobs on walls, trim, ceilings, and full room interiors — in any color.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🪚</div>
+          <div>
+            <h3>Cabinet Installs</h3>
+            <p>New kitchen and bathroom cabinet installations — perfectly level, secure, and finished clean.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🚿</div>
+          <div>
+            <h3>Vanity Transformations</h3>
+            <p>Full bathroom vanity upgrades from old and outdated to fresh and modern — including plumbing hookup.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Inspired by What You've Seen?</h2>
+      <p>
+        We can do the same — and better — for your home or property.<br>
+        Request a free quote and let's talk about your project.
+      </p>
+      <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+      <br>
+      <a href="tel:+13055550000" class="phone-link">📞 (305) 555-0000</a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>General <span>Services</span></h3>
+        <p>
+          Professional interior remodeling in Miami, FL.<br>
+          Drywall, painting, cabinets, vanities, and small interior remodels done right.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+13055550000">(305) 555-0000</a></li>
+          <li><a href="mailto:info@generalservicesmiami.com">info@generalservicesmiami.com</a></li>
+          <li><a href="contact.html">Get a Free Quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 General Services. Miami, FL. All rights reserved.</span>
+      <span>Interior Remodeling · Drywall · Painting · Cabinets · Vanities</span>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    function filterGallery(category, btn) {
+      // Update active button
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      // Filter items
+      document.querySelectorAll('#galleryGrid .gallery-item').forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.style.display = 'flex';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Free Quote | General Services – Miami, FL</title>
+  <meta name="description" content="Request a free quote for drywall repair, interior painting, cabinet installation, bathroom vanity installation, or interior remodeling in Miami, FL. Call or fill out our quick form." />
+  <meta name="keywords" content="free quote interior remodeling Miami, contact drywall painter cabinet installer Miami FL, home improvement quote Miami" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">General <span>Services</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="nav-cta">Get a Free Quote</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Get a Free Quote</h1>
+      <p>
+        Tell us about your project and we'll get back to you quickly with a clear, honest quote.
+        No pressure. No obligation.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Left: Contact Info -->
+        <div class="contact-info">
+          <span class="section-label">Reach Us Directly</span>
+          <h2>We're Ready to Help</h2>
+          <p>
+            Whether you have a small drywall patch or you're planning a full interior refresh,
+            we're happy to talk through your project. We serve Miami and surrounding areas in South Florida.
+          </p>
+
+          <div class="contact-items">
+
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div class="contact-item-text">
+                <strong>Phone</strong>
+                <a href="tel:+13055550000">(305) 555-0000</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">✉️</div>
+              <div class="contact-item-text">
+                <strong>Email</strong>
+                <a href="mailto:info@generalservicesmiami.com">info@generalservicesmiami.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div class="contact-item-text">
+                <strong>Service Area</strong>
+                <span style="color: #3a4455; font-size: 1rem;">Miami, FL &amp; Surrounding Areas</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">🕐</div>
+              <div class="contact-item-text">
+                <strong>Hours</strong>
+                <span style="color: #3a4455; font-size: 1rem;">Mon–Sat: 7:00 AM – 6:00 PM</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Response time note -->
+          <div style="margin-top: 36px; background: var(--light-bg); border-radius: 8px; padding: 20px 24px; border-left: 4px solid var(--accent);">
+            <p style="font-size: 0.95rem; font-weight: 600; color: var(--primary); margin-bottom: 4px;">We respond fast.</p>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">
+              Most quote requests receive a response within a few hours during business days.
+              For urgent requests, call us directly.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Right: Quote Form -->
+        <div class="quote-form">
+          <h3>Request Your Free Quote</h3>
+
+          <form id="quoteForm" onsubmit="submitForm(event)" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Jane Smith"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="(305) 000-0000"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@email.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Needed *</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service…</option>
+                <option value="drywall">Drywall Repair / Installation</option>
+                <option value="painting">Interior Painting</option>
+                <option value="cabinets">Cabinet Installation</option>
+                <option value="vanity">Bathroom Vanity Installation</option>
+                <option value="remodel">Interior Remodel Project</option>
+                <option value="multiple">Multiple Services / Not Sure</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="details">Project Details *</label>
+              <textarea
+                id="details"
+                name="details"
+                placeholder="Describe your project — what needs to be done, size of the space, any specific requirements, or questions you have."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">Send My Quote Request</button>
+            <p class="form-note">We'll follow up by phone or email — whichever you prefer.</p>
+
+          </form>
+
+          <!-- Success message (shown after submit) -->
+          <div class="form-success" id="formSuccess">
+            ✅ Thank you! We received your request and will be in touch shortly.
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REASSURANCE STRIP ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What to Expect</span>
+        <h2>After You Submit Your Request</h2>
+        <p>Here's exactly what happens next — no guessing, no runaround.</p>
+      </div>
+      <div class="process-steps">
+
+        <div class="process-step">
+          <div class="step-num">1</div>
+          <h3>We Review Your Request</h3>
+          <p>We look over your project details and prepare questions to give you the most accurate quote possible.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-num">2</div>
+          <h3>We Reach Out Fast</h3>
+          <p>You'll hear from us within a few hours on business days — by phone or email, your preference.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-num">3</div>
+          <h3>We Schedule a Walkthrough</h3>
+          <p>If needed, we'll visit the property to assess the scope and give you a firm, written quote.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-num">4</div>
+          <h3>You Decide — No Pressure</h3>
+          <p>The quote is free. You're never obligated to move forward, and we never pressure you.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Prefer to Just Call?</h2>
+      <p>
+        That works too. We're happy to answer questions over the phone and set up a visit.
+      </p>
+      <a href="tel:+13055550000" class="btn btn-primary" style="font-size: 1.1rem;">📞 Call (305) 555-0000</a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>General <span>Services</span></h3>
+        <p>
+          Professional interior remodeling in Miami, FL.<br>
+          Drywall, painting, cabinets, vanities, and small interior remodels done right.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+13055550000">(305) 555-0000</a></li>
+          <li><a href="mailto:info@generalservicesmiami.com">info@generalservicesmiami.com</a></li>
+          <li><a href="contact.html">Get a Free Quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 General Services. Miami, FL. All rights reserved.</span>
+      <span>Interior Remodeling · Drywall · Painting · Cabinets · Vanities</span>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    function submitForm(e) {
+      e.preventDefault();
+      const form = document.getElementById('quoteForm');
+      const success = document.getElementById('formSuccess');
+
+      // Basic validation
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const service = document.getElementById('service').value;
+      const details = document.getElementById('details').value.trim();
+
+      if (!name || !phone || !email || !service || !details) {
+        alert('Please fill out all required fields before submitting.');
+        return;
+      }
+
+      // In production, send data to your backend or form service here.
+      // For now we show a success state.
+      form.style.display = 'none';
+      success.style.display = 'block';
+
+      // Scroll to success message
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  </script>
+
+</body>
+</html>
